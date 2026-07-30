@@ -92,11 +92,7 @@ Ce projet permet notamment de :
 
 # Contenu du dépôt
 
-database/
 
-- Regaload.db
-
-sql/
 
 - Requetes_SQL.sql
 
